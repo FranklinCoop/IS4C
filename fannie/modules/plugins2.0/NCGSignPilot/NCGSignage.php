@@ -141,8 +141,8 @@ class NCGSignage extends \COREPOS\Fannie\API\item\FannieSignage
                 $newItem['brand'] = $model->brand();
                 $newItem['unitSize'] = $model->unitSize();
                 $newItem['unitOfMeasure'] = $this->getUnit($item['unitofmeasure'], $model->unitOfMesure());
-
-                if ($model->signPrice() === 'BOGO') {
+                
+                if (substr($model->signPrice(),0,4) === 'BOGO') {
                     $newItem['signPriceType'] = NCGSignage::PRICE_TYPE_BOGO;
                 } elseif ($model->priceDevider() > 1) {
                     $newItem['signPriceType'] = NCGSignage::PRICE_TYPE_SPLIT;

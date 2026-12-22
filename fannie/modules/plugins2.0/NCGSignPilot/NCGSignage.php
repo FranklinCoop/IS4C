@@ -47,7 +47,7 @@ class NCGSignage extends \COREPOS\Fannie\API\item\FannieSignage
         }
         //check if the upc is a plu and needs to be mapped to a upc.
         
-        $lookUpUPC = str_pad(ltrim($upc, '0'), 12, '0', STR_PAD_LEFT);
+        $lookUpUPC = str_pad(ltrim($upc, '0'), 13, '0', STR_PAD_LEFT);
         /*
         if ($len < 6) {
             $vendMapModel = new VendorSKUtoPLUModel($this->getDB());
